@@ -1,4 +1,4 @@
-# TrueVote3 – Secure E-Voting System
+# TrueVote – Secure E-Voting System
 
 A secure and transparent electronic voting platform built using Python and Django, with voter verification and blockchain technology to improve election security, transparency, and trust.
 
